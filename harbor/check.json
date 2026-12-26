@@ -1,0 +1,38 @@
+{
+  "version": "4.5.18 LTS",
+  "objects": 139,
+  "meshes": 129,
+  "materials": 14,
+  "collections": 7,
+  "cameras": 3,
+  "door_children": 16,
+  "bevels": 125,
+  "arrays": 8,
+  "resources_outside_blend": [],
+  "handle_center_mm_0": [
+    131.0,
+    -238.0,
+    165.0
+  ],
+  "handle_center_mm_90": [
+    -300.0,
+    -567.0,
+    165.0
+  ],
+  "handle_center_mm_95": [
+    -332.925,
+    -561.109,
+    165.0
+  ],
+  "side_vent_count_change": [
+    19,
+    16
+  ],
+  "vent_geometry_vertices": [
+    4104,
+    3456
+  ],
+  "tray_displacement_mm": 0.0,
+  "status": "PASS",
+  "sha256": "7a1d846c53181edff0100ba0e09f511e51ea8dec6e172a59211db131c9834f7d"
+}

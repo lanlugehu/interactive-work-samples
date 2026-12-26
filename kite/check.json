@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "version": "4.5.18 LTS",
+  "sha256": "1099cf352bebecae31a7d572712e63e15dac99704796fe581fcc234cffadf6c9",
+  "objects": 78,
+  "collections": 6,
+  "materials": 8,
+  "meshes": 64,
+  "bevels": 62,
+  "curves": 3,
+  "cameras": 3,
+  "poses": [
+    {
+      "angles_deg": [
+        112,
+        32,
+        -12
+      ],
+      "wrist_mm": [
+        143.2295,
+        0.0,
+        444.332
+      ],
+      "world_shade": -12.0,
+      "power": 1,
+      "area_energy": 450000.0,
+      "emission": 3.6
+    },
+    {
+      "angles_deg": [
+        100,
+        49,
+        -12
+      ],
+      "wrist_mm": [
+        139.4933,
+        0.0,
+        521.0568
+      ],
+      "world_shade": -12.0,
+      "power": 0.4,
+      "area_energy": 180000.0,
+      "emission": 1.44
+    },
+    {
+      "angles_deg": [
+        125,
+        18,
+        25
+      ],
+      "wrist_mm": [
+        122.7203,
+        0.0,
+        356.2372
+      ],
+      "world_shade": 25.0,
+      "power": 0,
+      "area_energy": 0.0,
+      "emission": 0.0
+    },
+    {
+      "angles_deg": [
+        112,
+        32,
+        -12
+      ],
+      "wrist_mm": [
+        143.2295,
+        0.0,
+        444.332
+      ],
+      "world_shade": -12.0,
+      "power": 1,
+      "area_energy": 450000.0,
+      "emission": 3.6
+    }
+  ],
+  "external_files": 0
+}

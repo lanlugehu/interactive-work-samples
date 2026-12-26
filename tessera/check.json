@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "version": "4.5.18 LTS",
+  "sha256": "cf5ba5f943ac474af3ee41adb1179e0eeb6aa72ba11d13fe212e7f143df0f4c0",
+  "groups": 1,
+  "objects": 21,
+  "group_nodes": 26,
+  "frames": 5,
+  "links": 38,
+  "inputs": [
+    "Glaze",
+    "Vein",
+    "Cells",
+    "Vein width",
+    "Warp",
+    "Seed",
+    "Grain",
+    "Roughness",
+    "Relief",
+    "Clear coat"
+  ],
+  "outputs": [
+    "Surface",
+    "Crack mask",
+    "Albedo",
+    "Roughness out"
+  ],
+  "asset": true,
+  "presets": [
+    0.03,
+    0.017,
+    0.026
+  ],
+  "samples_compared": 65536,
+  "widths": [
+    0.03,
+    0.075
+  ],
+  "mean_mask": [
+    0.0794777,
+    0.1908137
+  ],
+  "ratio": 2.40084,
+  "decreased_more_than_1e-5": 0,
+  "independent_instances": true,
+  "external_dependencies": 0
+}

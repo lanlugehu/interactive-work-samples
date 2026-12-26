@@ -1,0 +1,14 @@
+{
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1280,
+      "height": 720,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "24.000000",
+      "nb_read_frames": "576"
+    }
+  ]
+}
