@@ -1,6 +1,6 @@
 # 折页工作室　/　Selected studies
 
-Three editable product studies and a geometry animation. Each entry pairs an image with a measurable change to the underlying work. These are original work samples. The numbers come from local checks, with the results linked below.
+A mirrored puzzle game, three editable product studies and a geometry animation. Each entry pairs an image with a measurable change to the underlying work. These are original work samples. The numbers come from local checks, with the results linked below.
 
 这里展示独立制作的样例。点击图片可以放大，点击「检查记录」可查看数值。原生工程和委托题包单独交付，本仓库只收录预览、检测输出和注明可复跑的演示。
 
@@ -8,6 +8,18 @@ Three editable product studies and a geometry animation. Each entry pairs an ima
 |:---:|:---:|:---:|
 | [![微波炉整机](harbor/front.png)](harbor/front.png) | [![双臂台灯](kite/hero.png)](kite/hero.png) | [![三种釉色](tessera/palette.png)](tessera/palette.png) |
 | Product modeling | Articulated lamp | Procedural glaze |
+
+## Twin Lights
+
+**同一组方向键，两位守塔人。** 横向操作互为镜像。玩家要借礁石让其中一位停下，再让两人同时抵达星形灯座。第二关中，踏板亮起后的下一步才允许进门。
+
+Three puzzle boards with shortest solutions of 8, 13 and 20 moves. A second coordinate-based implementation checks all 5,580 reachable state and input pairs. The [test report](twin-lights/results.txt) includes five deliberately broken variants. The frames below are rendered from the game code.
+
+![Crescent Bay](twin-lights/bay.png)
+
+| Plate held at Latch Reef | North Cape |
+|---|---|
+| ![石门打开](twin-lights/press.png) | ![北斗岬](twin-lights/north.png) |
 
 ## Harbor 24
 

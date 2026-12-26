@@ -1,0 +1,18 @@
+$ node --version
+v26.13.1
+
+$ node tests/solve.cjs
+PASS stage 1 RRRUUUUR shortest 8 reachable 476 directed inputs 1904
+PASS stage 2 UURRRULLLURRU shortest 13 reachable 357 directed inputs 1428
+PASS stage 3 UUUURUURULLLUUUURRRR shortest 20 reachable 562 directed inputs 2248
+PASS 5580 transitions in three supplied maps and 41 trace records
+PASS snapshot gate, single arrival, locked win, hint purity, undo, reset, independent stages, blocked turn, invalid map, no-solution controls
+
+$ node tests/negative.cjs
+unchanged exit 0 accepted
+turn-ends-before-gate exit 1 rejected
+same-horizontal exit 1 rejected
+any-star exit 1 rejected
+bill-blocked exit 1 rejected
+disable-undo exit 1 rejected
+PASS baseline + five rejected mutations
