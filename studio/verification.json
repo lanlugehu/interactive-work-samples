@@ -1,0 +1,37 @@
+[
+  {
+    "file": "KiteStation.blend",
+    "expected": "PASS",
+    "observed": "PASS",
+    "exit": 0,
+    "sha256": "c697653e670b77a907fb3c209dd104fef41cc8365428441f8ecc548b5486835f"
+  },
+  {
+    "file": "negative/01-camera.blend",
+    "expected": "CAMERA",
+    "observed": "CAMERA",
+    "exit": 1,
+    "sha256": "a247b2d58ceaf05b1e1c4ed2bbb531313488cdc847c20b2d85dd464fe3009f62"
+  },
+  {
+    "file": "negative/02-direction.blend",
+    "expected": "AIM",
+    "observed": "AIM",
+    "exit": 1,
+    "sha256": "750bf392b35f86ba6d8a3ca08f8f4559be348b6edf9113adba50e43f443f934d"
+  },
+  {
+    "file": "negative/03-energy.blend",
+    "expected": "POWER",
+    "observed": "POWER",
+    "exit": 1,
+    "sha256": "34203602d17e13a36867adcbfb7ef448f8c58739d5f83f7b4bdcff465ddab289"
+  },
+  {
+    "file": "negative/04-range.blend",
+    "expected": "RANGE",
+    "observed": "RANGE",
+    "exit": 1,
+    "sha256": "a8b5fd63260948eec0cdd7a4e7403f7f40fd5164577e64725db7c3ffb3bcc0e0"
+  }
+]

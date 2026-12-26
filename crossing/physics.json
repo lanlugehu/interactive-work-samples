@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "speed": 0,
+      "frames": 768,
+      "inversions": 513,
+      "crossings": 17,
+      "wave_checks": 8757,
+      "first": 0.3,
+      "closest": 2.3,
+      "last": 4.3,
+      "adjacent_Hz": [
+        4,
+        4
+      ]
+    },
+    {
+      "speed": 68,
+      "frames": 768,
+      "inversions": 513,
+      "crossings": 17,
+      "wave_checks": 8757,
+      "first": 0.5,
+      "closest": 2.3,
+      "last": 4.5,
+      "adjacent_Hz": [
+        4.06732441197577,
+        3.934868072387897
+      ]
+    },
+    {
+      "speed": 136,
+      "frames": 768,
+      "inversions": 533,
+      "crossings": 17,
+      "wave_checks": 8757,
+      "first": 0.854400374531753,
+      "closest": 2.3,
+      "last": 4.854400374531753,
+      "adjacent_Hz": [
+        4.277667980330068,
+        3.756182215557309
+      ]
+    }
+  ]
+}

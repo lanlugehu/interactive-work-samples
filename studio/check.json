@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "objects": 103,
+  "meshes": 64,
+  "materials": 8,
+  "cameras": 3,
+  "preset_lights": 25,
+  "practical_lights": 1,
+  "external_files": 0,
+  "lighting_control_count": 13,
+  "light_drivers": 100,
+  "modes": [
+    {
+      "preset": "product_3pt",
+      "active": [
+        "L0.key",
+        "L0.fill",
+        "L0.rim",
+        "L0.top",
+        "L0.bounce"
+      ],
+      "watts": 24410000.0,
+      "ambient": 0.19,
+      "min_direction_cosine": 0.9999999
+    },
+    {
+      "preset": "softbox",
+      "active": [
+        "L1.key",
+        "L1.fill",
+        "L1.rim",
+        "L1.top",
+        "L1.bounce"
+      ],
+      "watts": 27100000.0,
+      "ambient": 0.42,
+      "min_direction_cosine": 0.9999999
+    },
+    {
+      "preset": "rim",
+      "active": [
+        "L2.key",
+        "L2.fill",
+        "L2.rim",
+        "L2.top",
+        "L2.bounce"
+      ],
+      "watts": 23190000.0,
+      "ambient": 0.045,
+      "min_direction_cosine": 0.9999999
+    },
+    {
+      "preset": "dark",
+      "active": [
+        "L3.key",
+        "L3.fill",
+        "L3.rim",
+        "L3.top",
+        "L3.bounce"
+      ],
+      "watts": 3360000.0,
+      "ambient": 0.009,
+      "min_direction_cosine": 0.9999999
+    },
+    {
+      "preset": "neutral",
+      "active": [
+        "L4.key",
+        "L4.fill",
+        "L4.rim",
+        "L4.top",
+        "L4.bounce"
+      ],
+      "watts": 21900000.0,
+      "ambient": 0.28,
+      "min_direction_cosine": 0.9999999
+    },
+    {
+      "preset": "product_3pt",
+      "active": [
+        "L0.key",
+        "L0.fill",
+        "L0.rim",
+        "L0.top",
+        "L0.bounce"
+      ],
+      "watts": 24410000.0,
+      "ambient": 0.19,
+      "min_direction_cosine": 0.9999999
+    }
+  ],
+  "adjusted": {
+    "preset": "rim",
+    "active": [
+      "L2.key",
+      "L2.fill",
+      "L2.rim",
+      "L2.top",
+      "L2.bounce"
+    ],
+    "watts": 11349901.219,
+    "ambient": 0.018,
+    "min_direction_cosine": 0.9999999
+  },
+  "off": {
+    "preset": "dark",
+    "active": [
+      "L3.key",
+      "L3.fill",
+      "L3.rim",
+      "L3.top",
+      "L3.bounce"
+    ],
+    "watts": 0.0,
+    "ambient": 0.0,
+    "min_direction_cosine": 0.9999999
+  },
+  "wrist_mm": [
+    [
+      139.4933,
+      0.0,
+      521.0568
+    ],
+    [
+      122.7203,
+      0.0,
+      356.2372
+    ],
+    [
+      143.2295,
+      0.0,
+      444.332
+    ]
+  ],
+  "file": "KiteStation.blend",
+  "version": "4.5.18 LTS",
+  "sha256": "c697653e670b77a907fb3c209dd104fef41cc8365428441f8ecc548b5486835f"
+}

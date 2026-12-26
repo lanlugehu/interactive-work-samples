@@ -1,0 +1,22 @@
+[
+  {
+    "case": "positive",
+    "exit": 0,
+    "expected": "accepted"
+  },
+  {
+    "case": "moving_center",
+    "exit": 1,
+    "expected": "rejected"
+  },
+  {
+    "case": "strict_boundary",
+    "exit": 1,
+    "expected": "rejected"
+  },
+  {
+    "case": "wrong_interval",
+    "exit": 1,
+    "expected": "rejected"
+  }
+]

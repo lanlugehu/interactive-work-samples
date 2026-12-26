@@ -1,6 +1,6 @@
 # 折页工作室　/　Selected studies
 
-A mirrored puzzle game, three editable product studies and a geometry animation. Each entry pairs an image with a measurable change to the underlying work. These are original work samples. The numbers come from local checks, with the results linked below.
+Interactive lessons, a mirrored puzzle game and editable product studies. Each preview links to measured results from the same project.
 
 这里展示独立制作的样例。点击图片可以放大，点击「检查记录」可查看数值。原生工程和委托题包单独交付，本仓库只收录预览、检测输出和注明可复跑的演示。
 
@@ -8,6 +8,24 @@ A mirrored puzzle game, three editable product studies and a geometry animation.
 |:---:|:---:|:---:|
 | [![微波炉整机](harbor/front.png)](harbor/front.png) | [![双臂台灯](kite/hero.png)](kite/hero.png) | [![三种釉色](tessera/palette.png)](tessera/palette.png) |
 | Product modeling | Articulated lamp | Procedural glaze |
+
+## Crossing · 听见它经过
+
+声源在第 216 帧经过最近点，接收器在第 312 帧才收到那个脉冲。中间相隔 0.300 秒，声源又走了 20.4 米。图中金色的 P08 圆心留在发射点。
+
+The six frames are decoded from a 32-second H.264 film. At the receiver, the two intervals around P08 give 4.0673 and 3.9349 pulses per second. The instantaneous value at P08 is 4.0000. The [event table](crossing/arrival.csv) covers 17 pulses at each of three source speeds.
+
+![多普勒效应逐帧教学示例](crossing/decoded.png)
+
+[逐帧检验](crossing/physics.json) · [三个错误模型](crossing/negative.json) · [视频解码规格](crossing/video.json)
+
+## Kite Station · 五组灯光预设
+
+固定产品和机位，只改变灯组。由左至右为产品三点光、柔光棚拍、轮廓光、暗背景和中性校验。每组五盏面光源，台灯本身有独立的光源。
+
+![Five lighting setups on the same articulated lamp](studio/looks.png)
+
+The saved Blender scene passed a round trip through all five presets. Four independently altered copies failed on camera choice, tracking direction, energy and control range. [Lighting table](studio/settings.csv) · [Switch and pose checks](studio/check.json) · [Positive and negative controls](studio/verification.json)
 
 ## Twin Lights
 
